@@ -30,70 +30,166 @@
     </nav>
 </header>
     
-<main>
-    <a href="/sorties.html">Voir les prochaines sorties</a><img src="/icons/fleche-blanche.svg" alt="Flèche droite">
-    <h2>Les prochaines sorties</h2>
-    <p>Chaque sortie est encadrée par un animateur diplômé. Inscription obligatoire, au plus tard le vendredi.</p>
-    <article>
-        <a href="/cretes-du-lomont.html">
-            <p>Moyen</p>
-            <img src="/medias/item-1-les-cretes-du-lomont.webp" alt="Une crête boisée, avec vue sur une vallée">
-            <h3>Les crêtes du Lomont</h3>
-            <img src="/icons/calendrier.svg" alt="">
-            <p>Dim. 7 mars · 9 h</p>
-            <img src="/icons/denivele.svg" alt="">
-            <p>14 km · 520 m de dénivelé</p>
-        </a>
-    </article>
+<main class="home">
+  <header class="hero">
+    <p class="hero__label">Club de randonnée</p>
+    <h1>Le Lomont à vos pieds, un dimanche sur deux.</h1>
+    <p class="hero__intro">
+      Des sorties encadrées pour tous les niveaux, du sentier facile au grand
+      dénivelé. Venez marcher avec nous: la première sortie est offerte.
+    </p>
+    <a class="button home__cta" href="/sorties.html">
+      Voir les prochaines sorties
+      <img class="home__cta-icon" src="/icons/fleche-blanche.svg" alt="">
+    </a>
+  </header>
 
-     <article>
-        <p>Moyen</p>
-        <a href="/raquettes-ballon-alsace.html">
-            <img src="/medias/item-2-raquettes.webp" alt="Des randonneurs en raquettes dans la neige">
-            <h3>Raquettes au Ballon d’Alsace</h3>
-            <img src="/icons/calendrier.svg" alt="">
-            <p>Dim. 14 mars · 8 h 30</p>
-            <img src="/icons/denivele.svg" alt="">
-            <p>9 km · 350 m de dénivelé</p>
-        </a>
-    </article>
+  <article class="home-outings" aria-labelledby="outings-title">
+    <h2 class="home__title" id="outings-title">Les prochaines sorties</h2>
+    <p class="home-outings__intro home__intro">
+      Chaque sortie est encadrée par un animateur diplômé. Inscription
+      obligatoire, au plus tard le vendredi.
+    </p>
 
-    <article>
-        <a href="/sorties.html">
-            <p>Facile</p>
-            <img src="/medias/item-3-le-tour-des-etangs.webp" alt="Un étang bordé d’arbres au printemps">
-            <h3>Le tour des étangs</h3>
-            <img src="/icons/calendrier.svg" alt="">
-            <p>Sam. 10 avr. · 14 h</p>
-            <img src="/icons/denivele.svg" alt="">
-            <p>7 km · 80 m de dénivelé</p>
-        </a>
-    </article>
+    <ul class="outing-list">
+      <li>
+        <article class="outing-card">
+          <a class="outing-card__image-link" href="/cretes-du-lomont.html">
+            <img
+              class="outing-card__image"
+              src="/medias/item-1-les-cretes-du-lomont.webp"
+              alt="Une crête boisée avec vue sur une vallée"
+            >
+          </a>
+          <header class="outing-card__content">
+            <p class="outing-card__level">Moyen</p>
+            <h3 class="outing-card__title"><a href="/cretes-du-lomont.html">Les crêtes du Lomont</a></h3>
+            <ul class="outing-card__details">
+              <li>
+                <img src="/icons/calendrier.svg" alt="">
+                <span>Dim. 7 mars · 9 h</span>
+              </li>
+              <li>
+                <img src="/icons/denivele.svg" alt="">
+                <span>14 km · 520 m de dénivelé</span>
+              </li>
+            </ul>
+          </header>
+        </article>
+      </li>
 
-    <a href="/sorties.html">Toutes les sorties du printemps</a><img src="/icons/fleche.svg" alt="Flèche droite">
-    <h2>Votre première sortie</h2>
-     <ol>
-         <li>
-             <h3>Vous vous inscrivez</h3>
-             <p>Par le formulaire, ou à la permanence du vendredi soir.</p>
-        </li>
-        <li>
-            <h3>Vous vous équipez</h3>
-            <p>De bonnes chaussures, de l’eau, un vêtement de pluie. On vous dit le reste.</p>
-        </li>
-        <li>
-            <h3>Vous marchez</h3>
-            <p>Au rythme du groupe : personne n’est jamais laissé derrière.</p>
-        </li>
+      <li>
+        <article class="outing-card">
+          <a class="outing-card__image-link" href="/raquettes-ballon-alsace.html">
+            <img
+              class="outing-card__image"
+              src="/medias/item-2-raquettes.webp"
+              alt="Des randonneurs en raquettes dans la neige"
+            >
+          </a>
+          <header class="outing-card__content">
+            <p class="outing-card__level">Moyen</p>
+            <h3 class="outing-card__title">
+              <a href="/raquettes-ballon-alsace.html">
+                Raquettes au Ballon d’Alsace
+              </a>
+            </h3>
+            <ul class="outing-card__details">
+              <li>
+                <img src="/icons/calendrier.svg" alt="">
+                <span>Dim. 14 mars · 8 h 30</span>
+              </li>
+              <li>
+                <img src="/icons/denivele.svg" alt="">
+                <span>9 km · 350 m de dénivelé</span>
+              </li>
+            </ul>
+          </header>
+        </article>
+      </li>
+
+      <li>
+        <article class="outing-card">
+          <a class="outing-card__image-link" href="/sorties.html">
+            <img
+              class="outing-card__image"
+              src="/medias/item-3-le-tour-des-etangs.webp"
+              alt="Un étang bordé d’arbres au printemps">
+          </a>
+          <header class="outing-card__content">
+            <p class="outing-card__level">Facile</p>
+            <h3 class="outing-card__title"><a href="/sorties.html">Le tour des étangs</a></h3>
+            <ul class="outing-card__details">
+              <li>
+                <img src="/icons/calendrier.svg" alt="">
+                <span>Sam. 10 avr. · 14 h</span>
+              </li>
+              <li>
+                <img src="/icons/denivele.svg" alt="">
+                <span>7 km · 80 m de dénivelé</span>
+              </li>
+            </ul>
+          </header>
+        </article>
+      </li>
+    </ul>
+
+    <a class="button button--outline" href="/sorties.html">
+      Toutes les sorties du printemps
+      <img src="/icons/fleche.svg" alt="">
+    </a>
+  </article>
+
+  <article class="home-steps" aria-labelledby="steps-title">
+    <h2 class="home__title" id="steps-title">Votre première sortie</h2>
+    <ol class="steps-list">
+      <li>
+        <strong class="steps-list__number">1</strong>
+        <article class="home-step-copy">
+          <h3 class="home__step-title">Vous vous inscrivez</h3>
+          <p>Par le formulaire, ou à la permanence du vendredi soir.</p>
+        </article>
+      </li>
+      <li>
+        <strong class="steps-list__number">2</strong>
+        <article class="home-step-copy">
+          <h3 class="home__step-title">Vous vous équipez</h3>
+          <p>
+            De bonnes chaussures, de l’eau, un vêtement de pluie.
+            On vous dit le reste.
+          </p>
+        </article>
+      </li>
+      <li>
+        <strong class="steps-list__number">3</strong>
+        <article class="home-step-copy">
+          <h3 class="home__step-title">Vous marchez</h3>
+          <p>Au rythme du groupe: personne n’est jamais laissé derrière.</p>
+        </article>
+      </li>
     </ol>
+  </article>
 
-    <p>Je suis arrivée pour une balade de sept kilomètres. Deux ans après, j’ai fait le tour du Mont-Blanc avec le club. »</p>
-    <p>Isabelle, adhérente depuis 2024</p>
+  <blockquote class="home-testimonial">
+    <p class="home__testimonial">
+      «Je suis arrivée pour une balade de sept kilomètres. Deux ans
+      après, j’ai fait le tour du Mont-Blanc avec le club.»
+    </p>
+    <cite class="home__testimonial-author">Isabelle, adhérente depuis 2024</cite>
+  </blockquote>
 
-    <h2>Adhérer : 35 € par an</h2>
-    <p>L’adhésion comprend la licence et l’assurance fédérales, l’accès à toutes les sorties et le prêt de raquettes et de bâtons.</p>
-    <a class="bouton" href="contact.html">Adhérer au club <img src="/icons/fleche-blanche.svg" alt=""></a>
-    </main>
+  <aside class="home-membership" aria-labelledby="membership-title">
+    <h2 class="home__title" id="membership-title">Adhérer: 35€ par an</h2>
+    <p>
+      L’adhésion comprend la licence et l’assurance fédérales, l’accès à toutes
+      les sorties et le prêt de raquettes et de bâtons.
+    </p>
+    <a class="button" href="/contact.html">
+      Adhérer au club
+      <img src="/icons/fleche-blanche.svg" alt="">
+    </a>
+  </aside>
+</main>
 
     <footer class="footer">
     <img class="footer__logo" src="/icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
