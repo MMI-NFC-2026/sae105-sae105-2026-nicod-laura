@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Les sorties - Les Semelles du Lomont</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="header">
+    <a class="header__logo" href="/index.html">
+        <img src="/icons/logo-boussole-rouge.svg" alt="Les Semelles du Lomont, retour à l’accueil">
+    </a>
+    <p class="header__nom">Les Semelles du Lomont</p>
+
+    <button class="header__burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+        <img src="/icons/menu.svg" alt="">
+    </button>
+
+    <nav class="menu" id="menu" popover aria-label="Principale">
+        <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
+            <img src="/icons/fermer.svg" alt="">
+        </button>
+        <ul class="menu__liste">
+            <li><a class="menu__lien" href="/sorties.html">Les sorties</a></li>
+            <li><a class="menu__lien" href="/le-club.html">Le club</a></li>
+            <li><a class="menu__lien" href="/contact.html">Contact et adhésion</a></li>
+            <li><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
+        </ul>
+    </nav>
+</header>
+    <main>
+         <nav aria-label="Fil d’Ariane">
+            <ol>
+                <li><a href="index.html">Accueil</a></li>
+                <li>Les sorties</li>
+            </ol>
+        </nav>
+
+    <h1>Les sorties du printemps</h1>
+    <p>Rendez-vous sur le parking de la Maison des associations, sauf mention contraire. Covoiturage organisé au départ.</p>
+    
+    <form action="" method="get">
+         <label for="niveau">Niveau</label>
+                <select id="niveau" name="niveau">
+                    <option value="tous">Tous</option>
+                    <option value="facile">Facile</option>
+                    <option value="moyen">Moyen</option>
+                    <option value="sportif">Sportif</option>
+                </select>
+
+                <label for="mois">Mois</label>
+                <select id="mois" name="mois">
+                    <option value="2027-03">Mars 2027</option>
+                    <option value="2027-04">Avril 2027</option>
+                    <option value="2027-05">Mai 2027</option>
+                </select>
+         <button type="submit">Filtrer</button>
+    </form>
+
+    <h2>6 sorties ce printemps</h2>
+
+    <article>
+        <a href="/cretes-du-lomont.html">
+            <p>Moyen</p>
+            <img src="/medias/item-1-les-cretes-du-lomont.webp" alt="Une crête boisée, avec vue sur une vallée">
+            <h3>Les crêtes du Lomont</h3>
+            <img src="/icons/calendrier.svg" alt="">
+            <p>Dim. 7 mars · 9 h</p>
+            <img src="/icons/denivele.svg" alt="">
+            <p>14 km · 520 m de dénivelé</p>
+        </a>
+    </article>
+
+    <article>
+        <a href="/raquettes-ballon-alsace.html">
+            <p>Moyen</p>
+            <img src="/medias/item-2-raquettes.webp" alt="Des randonneurs en raquettes dans la neige">
+            <h3>Raquettes au Ballon d’Alsace</h3>
+            <img src="/icons/calendrier.svg" alt="">
+            <p>Dim. 14 mars · 8 h 30</p>
+            <img src="/icons/denivele.svg" alt="">
+            <p>9 km · 350 m de dénivelé</p>
+        </a>
+    </article>
+
+    <article>
+        <p>Facile</p>
+        <img src="/medias/item-3-le-tour-des-etangs.webp" alt="Un étang bordé d’arbres au printemps">
+        <h3>Le tour des étangs</h3>
+        <img src="/icons/calendrier.svg" alt="">
+        <p>Sam. 10 avr. · 14 h</p>
+        <img src="/icons/denivele.svg" alt="">
+        <p>7 km · 80 m de dénivelé</p>
+    </article>
+
+    <article>
+            <p>Sportif</p>
+            <img src="/medias/item-4-le-belvedere-de-la-roche1.webp" alt="Un randonneur au sommet d’un rocher">
+            <h3>Le belvédère de la Roche </h3>
+            <img src="/icons/calendrier.svg" alt="">
+            <p>Dim. 25 avr. · 8 h</p>
+            <img src="/icons/denivele.svg" alt="">
+            <p>19 km · 900 m de dénivelé</p>
+    </article>
+
+    <article>
+            <p>Facile</p>
+            <img src="/medias/item-5-balade-nocturne1.webp" alt="Des lampes frontales dans une forêt, la nuit">
+            <h3>Balade nocturne aux flambeaux</h3>
+            <img src="/icons/calendrier.svg" alt="">
+            <p>Ven. 7 mai · 21 h</p>
+            <img src="/icons/denivele.svg" alt="">
+            <p>5 km · 60 m de dénivelé</p>
+    </article>
+
+    <article>
+            <p>Sportif</p>
+            <img src="/medias/item-6-les-gorges-du-doubs1.webp" alt="Une rivière encaissée entre des falaises">
+            <h3>Les gorges du Doubs</h3>
+            <img src="/icons/calendrier.svg" alt="">
+            <p>Dim. 23 mai · 8 h</p>
+            <img src="/icons/denivele.svg" alt="">
+            <p>17 km · 750 m de dénivelé</p>
+    </article>
+    </main>
+    <footer class="footer">
+    <img class="footer__logo" src="/icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
+    <p class="footer__nom">Les Semelles du Lomont</p>
+    <p class="footer__activite">Club de randonnée</p>
+
+    <address class="footer__infos">
+        <p class="footer__ligne">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
+        <p class="footer__ligne">Permanence le vendredi, 18 h – 20 h</p>
+        <p class="footer__ligne"><img src="/icons/courriel-jaune.svg" alt=""><a class="footer__lien-contact" href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></p>
+        <p class="footer__ligne"><img src="/icons/telephone-jaune.svg" alt="">03 53 01 00 44</p>
+    </address>
+
+    <nav class="footer__nav" aria-label="Pied de page">
+        <ul class="footer__liste">
+        <li><a class="footer__lien" href="/sorties.html">Les sorties</a></li>
+        <li><a class="footer__lien" href="/le-club.html">Le club</a></li>
+        <li><a class="footer__lien" href="/contact.html">Contact et adhésion</a></li>
+        <li><a class="footer__lien" href="/mentions-legales.html">Mentions légales</a></li>
+        </ul>
+    </nav>
+    <p class="footer__copyright">© 2027 Les Semelles du Lomont — association loi 1901</p>
+</footer>
+</body>
+</html>

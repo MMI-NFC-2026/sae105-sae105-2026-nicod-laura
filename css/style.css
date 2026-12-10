@@ -1,0 +1,346 @@
+/* ---------- 1. Charte (variables) ---------- */
+:root {
+  /* Police */
+  /* color */
+  --check: #1d3fd1;
+  --couleur-accent: #d0182a;
+  --couleur-accent-jaune: #ffe600;
+  --couleur-surface: #ffffff;
+  --couleur-surface-grise: #f1f1ee;
+  --couleur-séparation: #f5ede3;
+  --couleur-texte: #0d0d0d;
+  --couleur-texte-secondaire: #4a4a4a;
+  /* number (base 1rem = 16px) */
+  --space-4xl: 3rem; /* 48px */
+  --espacement-space-xs: 0.25rem; /* 4px */
+  --espacement-space-s: 0.75rem; /* 12px */
+  --espacement-space-m: 1rem; /* 16px */
+  --espacement-space-l: 1.25rem; /* 20px */
+  --espacement-space-xl: 1.5rem; /* 24px */
+  --espacement-space-2xl: 2rem; /* 32px */
+  --espacement-space-3xl: 3rem; /* 48px */
+  --taille-typo-sm: 0.875rem; /* 14px */
+  --taille-typo-base: 1rem; /* 16px */
+  --taille-typo-xl: 1.25rem; /* 20px */
+  --taille-typo-2xl: 1.75rem; /* 28px */
+  --taille-typo-3xl: 2.5rem; /* 40px */
+  --taille-typo-4xl: 3.5rem; /* 56px */
+  /* string */
+  --typographie-texte: "Barlow";
+  --typographie-titre: "Barlow Condensed";
+}
+
+/* ---------- 2. Polices ----------*/
+@font-face {
+  font-family: "Barlow";
+  src: url("/fonts/Barlow-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("/fonts/Barlow-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("/fonts/Barlow-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("/fonts/BarlowCondensed-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("/fonts/BarlowCondensed-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* ---------- 3. Base ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--typographie-texte), system-ui, sans-serif;
+  font-size: var(--taille-typo-base); /* 16px */
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--couleur-texte);
+  background: var(--couleur-surface);
+}
+
+h1, h2, h3 {
+  margin: 0 0 var(--espacement-space-s);
+  font-family: var(--typographie-titre), sans-serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: var(--taille-typo-4xl); /* 56px */
+  line-height: 1.05;
+}
+
+h2 {
+  font-size: var(--taille-typo-3xl); /* 40px */
+  line-height: 1.1;
+}
+
+h3 {
+  font-size: var(--taille-typo-xl); /* 20px */
+  line-height: 1.25;
+}
+a {
+     color: var(--couleur-accent);
+     text-decoration: none;
+}
+
+p { 
+    margin: 0 0 var(--espacement-space-m); 
+}
+
+
+img, video { 
+    max-width: 100%; height: auto; 
+}
+
+main, header, footer { 
+    padding-inline: var(--espacement-space-m); 
+}
+
+
+/* ---------- 4. Contenu ---------- */
+
+header {
+  display: flex;
+  align-items: center;
+  gap: var(--espacement-space-s);
+  padding-block: var(--espacement-space-s);
+  border-bottom: 4px solid var(--couleur-accent);
+}
+
+.header__logo {
+  display: flex;
+}
+
+.header__logo img {
+  display: block;
+  height: 24px;
+  width: auto;
+}
+.header__burger {
+  margin-left: auto;
+  padding: var(--espacement-space-xs);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.header__nom {
+  margin: 0;
+  font-family: var(--typographie-titre), sans-serif;
+  font-weight: 700;
+  font-size: var(--taille-typo-xl);
+  text-transform: uppercase;
+}
+
+.header__burger img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+/* Menu popover */
+.menu:popover-open {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacement-space-xl);
+  width: min(22rem, 100vw);
+  height: 100dvh;
+  margin: 0 0 0 auto;
+  padding: var(--espacement-space-xl) var(--espacement-space-m);
+  border: 0;
+  border-left: 4px solid var(--couleur-accent);
+  background: var(--couleur-surface);
+  color: var(--couleur-texte);
+}
+
+.menu::backdrop {
+  background: rgba(13, 13, 13, 0.5);
+}
+
+.menu__fermer {
+  align-self: flex-end;
+  padding: var(--espacement-space-xs);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.menu__fermer img {
+  display: block;
+  width: 28px;
+  height: 28px;
+}
+
+.menu__liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacement-space-m);
+}
+
+.menu__lien {
+  display: inline-block;
+  padding-block: var(--espacement-space-xs);
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: var(--taille-typo-2xl);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--couleur-surface);
+}
+
+.menu__lien:hover,
+.menu__lien:focus-visible {
+  color: var(--couleur-accent);
+}
+
+.carte-sortie__badge {
+  display: inline-block;
+  margin-bottom: var(--espacement-space-xs);
+  padding: 0.2rem var(--espacement-space-s);
+  background: var(--couleur-accent-jaune);
+  color: var(--couleur-texte);
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: var(--taille-typo-sm); /* 14px */
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.carte-sortie__titre {
+  margin-bottom: var(--espacement-space-xs);
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: var(--taille-typo-xl); /* 20px */
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.carte-sortie__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--espacement-space-xs);
+  margin-bottom: var(--espacement-space-xs);
+  font-family: var(--typographie-texte), sans-serif;
+  font-size: var(--taille-typo-sm); /* 14px */
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--couleur-texte);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  margin-top: var(--espacement-space-3xl);
+  padding-block: var(--espacement-space-2xl);
+  background: var(--couleur-texte);
+  color: var(--couleur-surface);
+}
+
+.footer__logo {
+  display: block;
+  height: 32px;
+  width: auto;
+  margin-bottom: var(--espacement-space-s);
+  
+}
+
+.footer__nom {
+  margin: 0;
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: var(--taille-typo-2xl);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--couleur-surface);
+}
+
+
+.footer__activite {
+  font-size: var(--taille-typo-sm);
+  color: var(--couleur-surface-grise);
+}
+
+.footer__infos {
+  font-style: normal;
+  margin-block: var(--espacement-space-l);
+  display: grid;
+  gap: var(--espacement-space-xs);
+}
+
+.footer__ligne {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--espacement-space-xs);
+  font-size: var(--taille-typo-sm);
+}
+
+.footer__ligne img {
+  width: 16px;
+  height: 16px;
+}
+
+.footer__lien-contact {
+  color: var(--couleur-surface);
+}
+
+.footer__nav {
+  margin-block: var(--espacement-space-l);
+}
+
+.footer__liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacement-space-xs);
+}
+
+.footer__lien {
+  color: var(--couleur-surface);
+  font-weight: 500;
+}
+
+.footer__lien:hover,
+.footer__lien:focus-visible {
+  color: var(--couleur-surface);
+}
+
+.footer__copyright {
+  margin: var(--espacement-space-xl) 0 0;
+  padding-top: var(--espacement-space-m);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: var(--taille-typo-sm);
+  color: var(--couleur-accent-jaune);
+}
+
+
+.footer__marque {
+  display: flex;
+  align-items: center;
+  gap: var(--espacement-space-s);
+}
+
+
+
