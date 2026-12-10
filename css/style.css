@@ -104,6 +104,7 @@ a {
 
 p { 
     margin: 0 0 var(--espacement-space-m); 
+    color: var(--couleur-texte-secondaire);
 }
 
 
@@ -148,6 +149,7 @@ main, header, footer {
   font: 600 20px/1.25 var(--typographie-titre), sans-serif;
   text-transform: none;
   white-space: nowrap;
+  color: var(--couleur-texte);
 }
 
 .header__burger {
@@ -297,13 +299,7 @@ header.hero {
 }
 
 
-.outing-card {
-  width: 100%;
-  min-height: 334px;
-  overflow: hidden;
-  background: var(--couleur-surface);
-  border: 1px solid var(--couleur-texte);
-}
+
 
 .outing-card__image-link {
   height: 176px;
@@ -311,12 +307,6 @@ header.hero {
   overflow: hidden;
 }
 
-.outing-card__image {
-  width: 100%;
-  height: 176px;
-  display: block;
-  object-fit: cover;
-}
 
 header.outing-card__content {
   min-height: 156px;
@@ -338,6 +328,21 @@ header.outing-card__content {
   letter-spacing: 0.56px;
   line-height: 1.1;
   text-transform: uppercase;
+}
+
+.outing-card {
+  width: 100%;
+  min-height: 334px;
+  overflow: hidden;
+  background: var(--couleur-surface);
+  border: 1px solid var(--couleur-texte);
+}
+
+.outing-card__image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
 }
 
 .outing-card__title {
@@ -435,11 +440,13 @@ header.outing-card__content {
   margin: 0;
   font: 600 28px/1.2 var(--typographie-titre), sans-serif;
   letter-spacing: -1px;
+  color: var(--couleur-surface);
 }
 
 .home__testimonial-author {
   font-size: 14px;
   font-style: normal;
+  color: var(--couleur-accent-jaune);
 
 }
 
@@ -457,30 +464,38 @@ header.outing-card__content {
 }
 
 .footer {
-  padding: 2rem 1.25rem 1.5rem;
-  background: #0d0d0d;
-  color: #fff;
+  padding: 32px 20px 24px;
+  background-color: var(--couleur-texte);
+  color: var(--couleur-surface);
   font-family: var(--typographie-texte), sans-serif;
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: var(--espacement-space-m);
+  line-height: 1.55;
 }
-
 
 .footer__logo {
   display: inline-block;
-  margin-right: 8px;
+  width: 24px;
+  height: 24px;
+  margin-right: 4px;
   vertical-align: middle;
 }
 
 .footer__nom {
   display: inline-block;
-  font-size: 28px;
+  margin: 0;
+  color: var(--couleur-surface);
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: var(--taille-typo-2xl);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.28px;
   vertical-align: middle;
 }
 
 .footer__activite {
-  margin: 0 0 1.5rem;
+  margin: var(--espacement-space-xl) 0 var(--espacement-space-s);
   color: var(--couleur-surface);
+  font-weight: 700;
 }
 
 .footer__infos {
@@ -490,50 +505,57 @@ header.outing-card__content {
 
 .footer__ligne {
   display: flex;
-  align-items: flex-start;
-  gap: 0.6rem;
-  margin: 0 0 0.75rem;
-  line-height: 1.5;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 var(--espacement-space-s);
+  line-height: 1.55;
+}
+
+.footer__ligne:nth-child(3) {
+  margin-top: 8px;
 }
 
 .footer__ligne img {
-  flex: 0 0 24px;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
 }
 
 .footer__lien-contact {
   color: var(--couleur-surface);
   text-decoration: none;
-  overflow-wrap: anywhere;
 }
 
 .footer__nav {
-  margin-top: 1.5rem;
+  margin-top: 20px;
 }
 
 .footer__liste {
-  border-top: 1px solid var(--couleur-séparation);
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
   margin: 0;
-  padding: 0;
+  padding: var(--espacement-space-xl) 0 0;
+  border-top: 1px solid var(--couleur-séparation);
   list-style: none;
+}
+
+.footer__liste li {
+  margin-bottom: 12px;
 }
 
 .footer__lien {
   color: var(--couleur-surface);
+  font-size: 16px;
   text-decoration: none;
 }
 
-
-
 .footer__copyright {
-  margin: 1.5rem 0 0;
-  padding-top: 1rem;
-  color:var(--couleur-accent-jaune);
-  font-size: 0.875rem;
+  margin: 8px 0 0;
+  color: var(--couleur-accent-jaune);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.footer__nom,
+.footer__ligne {
+  color: var(--couleur-surface);
 }
 
 /* Pages intérieures */
@@ -554,37 +576,104 @@ header.outing-card__content {
 
 /* Fil d’Ariane */
 .breadcrumb {
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
 .breadcrumb__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   margin: 0;
   padding: 0;
+  color: var(--couleur-texte-secondaire);
+  font-size: 14px;
+  line-height: 1.45;
   list-style: none;
+}
+
+.breadcrumb__list li + li::before {
+  content: "/";
+  margin-right: 8px;
   color: var(--couleur-texte-secondaire);
 }
 
+.breadcrumb__list a {
+  color: var(--couleur-texte);
+  text-decoration: none;
+}
+
 /* Page des sorties */
-.page-count {
-  margin: 24px 0 16px;
-  font-size: 24px;
+.page--club {
+  padding: 24px 24px;
 }
 
-.outing-card {
-  margin-bottom: 20px;
-  border: 1px solid var(--couleur-texte);
-  background-color: var(--couleur-surface);
-}
-
-.outing-card__image {
+.page--club .club__video {
+  display: block;
   width: 100%;
-  height: 176px;
+  aspect-ratio: 16 / 9;
+  margin: 24px 0 28px;
   object-fit: cover;
 }
 
-.outing-card__title {
-  margin: 16px;
-  font-size: 22px;
+.page--club .page__subtitle {
+  margin: 28px 0 16px;
+  font-size: 40px;
+  line-height: 1.1;
+}
+
+.page--club > p {
+  margin-bottom: 24px;
+}
+
+.page--club .club__quote {
+  margin: 24px -24px;
+  padding: 32px 16px;
+  background-color: var(--couleur-texte);
+}
+
+.page--club .club__team {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page--club .club__member {
+  margin: 0;
+  padding: 0;
+  background: none;
+}
+
+.page--club .club__member p {
+  margin: 0;
+}
+
+.page--club .club__member p:first-child {
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.page--club .club__member p + p {
+  margin-top: 4px;
+  color: var(--couleur-texte-secondaire);
+  font-size: 14px;
+}
+
+.club__partners {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 16px;
+  align-items: center;
+}
+
+.page--club .club__partner-logo {
+  width: 100%;
+  height: 72px;
+  margin: 0;
+  object-fit: contain;
 }
 
 /* Détail d’une sortie */
@@ -743,4 +832,132 @@ header.outing-card__content {
 .niveaux__public {
   margin: 0;
   color: var(--couleur-texte-secondaire);
+}
+
+/* Menu ouvert */
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0 12px 32px 20px;
+  border: 0;
+  background-color: var(--couleur-texte);
+  color: var(--couleur-surface);
+  padding-top: 16px;
+}
+
+.menu__logo {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.menu__logo img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.menu__nom {
+  display: inline-flex;
+  margin: 0;
+  color: var(--couleur-surface);
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  vertical-align: middle;
+  align-items: center;
+  margin: 0 0 0 8px;
+}
+
+.menu__fermer {
+  float: right;
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  border: 0;
+  background-color: transparent;
+}
+
+.menu__fermer img {
+  width: 24px;
+  height: 24px;
+}
+
+.menu__liste {
+  clear: both;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu__liste li {
+  margin-bottom: 20px;
+}
+
+.menu__lien {
+  color: var(--couleur-surface);
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.menu__lien[aria-current="page"] {
+  color: var(--couleur-accent-jaune);
+  text-decoration: underline;
+
+}
+
+
+.filters {
+  margin: 32px 0;
+  padding: 24px 20px;
+  background-color: var(--couleur-surface-grise);
+}
+
+.filters__titre {
+  margin: 0 0 20px;
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: 40px;
+  line-height: 1.1;
+}
+
+.filters__fields {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  border: 0;
+}
+
+.filters__fields label {
+  font-size: 20px;
+}
+
+.filters__fields select {
+  width: 100%;
+  height: 56px;
+  margin-bottom: 12px;
+  padding: 12px;
+  border: 2px solid var(--couleur-texte-secondaire);
+  background-color: var(--couleur-surface);
+  font: inherit;
+}
+
+.filters__fields button {
+  width: 92px;
+  min-height: 47px;
+  padding: 14px 24px;
+  background-color: var(--couleur-accent);
+  color: var(--couleur-surface);
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: 16px;
+  font-weight: 700;
 }

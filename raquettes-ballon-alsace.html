@@ -18,8 +18,11 @@
     </button>
 
     <nav class="menu" id="menu" popover aria-label="Principale">
+        <a class="menu__logo" href="/index.html">
+        <img src="/icons/logo-boussole-jaune.svg" alt=""> </a>
+        <p class="menu__nom">Les Semelles du Lomont</p>
         <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
-            <img src="/icons/fermer.svg" alt="">
+            <img src="/icons/fermer-blanche.svg" alt="">
         </button>
         <ul class="menu__liste">
             <li><a class="menu__lien" href="/sorties.html">Les sorties</a></li>
@@ -29,7 +32,15 @@
         </ul>
     </nav>
     </header>
+    
     <main class="page page--sortie-detail">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+            <ol class="breadcrumb__list">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="sorties.html">Les sorties</a></li>
+                <li>Raquettes au Ballon d’Alsace</li>
+            </ol>
+        </nav>
         <img class="detail__hero" src="/medias/item-2-raquettes.webp" alt="Des randonneurs en raquettes dans la neige">
         <p class="outing-card__level">Moyen</p>
         <h1 class="page-heading__title">Raquettes au Ballon d’Alsace</h1>

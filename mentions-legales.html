@@ -18,18 +18,29 @@
     </button>
 
     <nav class="menu" id="menu" popover aria-label="Principale">
+        <a class="menu__logo" href="/index.html">
+        <img src="/icons/logo-boussole-jaune.svg" alt=""> </a>
+        <p class="menu__nom">Les Semelles du Lomont</p>
         <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
-            <img src="/icons/fermer.svg" alt="">
+            <img src="/icons/fermer-blanche.svg" alt="">
         </button>
         <ul class="menu__liste">
             <li><a class="menu__lien" href="/sorties.html">Les sorties</a></li>
             <li><a class="menu__lien" href="/le-club.html">Le club</a></li>
             <li><a class="menu__lien" href="/contact.html">Contact et adhésion</a></li>
-            <li><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
+            <li><a class="menu__lien" href="/mentions-legales.html" aria-current="page">Mentions légales</a></li>
         </ul>
     </nav>
 </header>
+
     <main class="page page--legal">
+        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+            <ol class="breadcrumb__list">
+                <li><a href="index.html">Accueil</a></li>
+                <li>Mentions légales</li>
+            </ol>
+        </nav>
+        
         <h1 class="page-heading__title">Mentions légales</h1>
         <h2 class="page__subtitle">Éditeur du site</h2>
         <p>Association Les Semelles du Lomont, loi 1901, Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans. Directrice de la publication : Fatou Diallo.</p>
