@@ -25,21 +25,20 @@
             <img src="/icons/fermer-blanche.svg" alt="">
         </button>
         <ul class="menu__liste">
+            <li><a class="menu__lien" href="/index.html">Accueil</a></li>
             <li><a class="menu__lien" href="/sorties.html">Les sorties</a></li>
-            <li><a class="menu__lien" href="/le-club.html">Le club</a></li>
-            <li><a class="menu__lien" href="/contact.html" aria-current="page">Contact et adhésion</a></li>
-            <li><a class="menu__lien" href="/mentions-legales.html">Mentions légales</a></li>
+             <li><a class="menu__lien" href="/le-club.html">Le club</a></li>
+            <li><a class="menu__lien" href="/contact.html">Contact et adhésion</a></li>
         </ul>
     </nav>
 </header>
+    <main class="page page--contact">
         <nav class="breadcrumb" aria-label="Fil d’Ariane">
             <ol class="breadcrumb__list">
-                <li><a href="index.html">Accueil</a></li>
-                <li>Contact et adhésion</li>
+                <li><a href="/index.html">Accueil</a></li>
+                <li aria-current="page">Contact et adhésion</li>
             </ol>
         </nav>
-
-    <main class="page page--contact">
         <h1 class="page-heading__title">Contact et adhésion</h1>
         <p class="page-heading__intro">Une question sur une sortie, le niveau demandé, l’adhésion ? Écrivez-nous, ou passez à la permanence du vendredi soir.</p>
 
@@ -49,47 +48,61 @@
 
             <label for="courriel">Courriel</label>
             <input type="email" id="courriel" name="courriel" required>
-            <p>Pour vous répondre — jamais transmis.</p>
+              <p class="contact-form__note">Pour vous répondre — jamais transmis.</p>
 
             <label for="telephone">Téléphone (facultatif)</label>
             <input type="tel" id="telephone" name="telephone">
 
-            <label for="objet">Objet ▾</label>
-                <select id="objet" name="objet" required>
-                    <option value="inscription">Inscription à une sortie</option>
-                    <option value="adhesion">Adhésion</option>
-                    <option value="materiel">Prêt de matériel</option>
-                    <option value="autre">Autre</option>
-                </select>
+            <label for="objet">Objet</label>
+            <select id="objet" name="objet" required>
+                <option value="" selected disabled></option>
+                <option value="inscription">Inscription à une sortie</option>
+                <option value="adhesion">Adhésion</option>
+                <option value="materiel">Prêt de matériel</option>
+                <option value="autre">Autre</option>
+            </select>
+               <p class="contact-form__note">Inscription à une sortie · Adhésion · Prêt de matériel · Autre</p>
 
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="6" required></textarea>
 
-            <input type="checkbox" id="consentement" name="consentement" required>
-                <label for="consentement">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+            <label class="contact-form__consent">
+                <input type="checkbox" id="consentement" name="consentement" required>
+                <span>J’accepte que mes données servent uniquement à traiter ma demande.</span>
+            </label>
 
             <button type="submit">Envoyer le message</button>
         </form>
 
         <h2 class="page__subtitle">Nous trouver</h2>
+
+        <address class="contact__infos">
+        <p class="contact__ligne">
             <img src="/icons/lieu.svg" alt="">
-            <p>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
-            <img src="/icons/horaires.svg" alt="">
-            <p>permanence le vendredi, 18 h – 20 h</p>
+            <span>Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</span>
+        </p>
+        <p class="contact__ligne">
+            <img src="/icons/horloge.svg" alt="">
+            <span>Permanence le vendredi, 18 h – 20 h</span>
+        </p>
+        <p class="contact__ligne">
             <img src="/icons/courriel.svg" alt="">
-            <p><a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></p>
+            <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a>
+        </p>
+        <p class="contact__ligne">
             <img src="/icons/telephone.svg" alt="">
-            <p>03 53 01 00 44</p>
+            <a href="tel:0353010044">03 53 01 00 44</a>
+        </p>
+        </address>
 
-        <iframe class="contact__map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13899.431683325198!2d6.760603248363203!3d47.37931204571033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47920e346f86c10d%3A0x9beec3dcdf3ea4cb!2s25150%20Pont-de-Roide-Vermondans!5e1!3m2!1sfr!2sfr!4v1796832743353!5m2!1sfr!2sfr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-
+       <img src="/medias/plan.webp" alt="">
 
     </main>
 
     <footer class="footer">
-  <img class="footer__logo" src="/icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
-  <p class="footer__nom">Les Semelles du Lomont</p>
-  <p class="footer__activite">Club de randonnée</p>
+    <img class="footer__logo" src="/icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
+    <p class="footer__nom">Les Semelles du Lomont</p>
+    <p class="footer__activite">Club de randonnée</p>
 
   <address class="footer__infos">
     <p class="footer__ligne">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
