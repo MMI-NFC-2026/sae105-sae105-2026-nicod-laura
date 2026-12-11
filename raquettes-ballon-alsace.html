@@ -4,31 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Les raquettes au Ballon d’Alsace - Les Semelles du Lomont</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./src/script.js" defer></script>
+    
 </head>
 <body>
     <header class="header">
-    <a class="header__logo" href="/index.html">
-        <img src="/icons/logo-boussole-rouge.svg" alt="Les Semelles du Lomont, retour à l’accueil">
+    <a class="header__logo" href="./index.html">
+        <img src="./icons/logo-boussole-rouge.svg" alt="Les Semelles du Lomont, retour à l’accueil">
     </a>
     <p class="header__nom">Les Semelles du Lomont</p>
 
     <button class="header__burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
-        <img src="/icons/menu.svg" alt="">
+        <img src="./icons/menu.svg" alt="">
     </button>
 
     <nav class="menu" id="menu" popover aria-label="Principale">
-        <a class="menu__logo" href="/index.html">
-        <img src="/icons/logo-boussole-jaune.svg" alt=""> </a>
+        <a class="menu__logo" href="./index.html">
+        <img src="./icons/logo-boussole-jaune.svg" alt=""> </a>
         <p class="menu__nom">Les Semelles du Lomont</p>
         <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
-            <img src="/icons/fermer-blanche.svg" alt="">
+            <img src="./icons/fermer-blanche.svg" alt="">
         </button>
         <ul class="menu__liste">
-            <li><a class="menu__lien" href="/index.html">Accueil</a></li>
-            <li><a class="menu__lien" href="/sorties.html">Les sorties</a></li>
-             <li><a class="menu__lien" href="/le-club.html">Le club</a></li>
-            <li><a class="menu__lien" href="/contact.html">Contact et adhésion</a></li>
+            <li><a class="menu__lien" href="./index.html">Accueil</a></li>
+            <li><a class="menu__lien" href="./sorties.html">Les sorties</a></li>
+             <li><a class="menu__lien" href="./le-club.html">Le club</a></li>
+            <li><a class="menu__lien" href="./contact.html">Contact et adhésion</a></li>
         </ul>
     </nav>
     </header>
@@ -43,7 +45,7 @@
         </nav>
         <header class="detail__hero">
         <img class="detail__hero-image"
-            src="/medias/item-2-raquettes.webp"
+            src="./medias/item-2-raquettes.webp"
             alt="Des randonneurs en raquettes dans la neige"
             data-lightbox
             data-lightbox-caption="Sur les hauteurs du Ballon, après la forêt."
@@ -71,37 +73,37 @@
                 <dd>moyen : une première expérience en raquettes est la bienvenue</dd>
             </dl>
 
-        <a class="button" href="/contact.html">S’inscrire à cette sortie<img src="/icons/fleche-blanche.svg" alt=""></a>
+        <a class="button" href="./contact.html">S’inscrire à cette sortie<img src="./icons/fleche-blanche.svg" alt=""></a>
 
         <h2 class="detail__subtitle">Le parcours</h2>
         <ul class="check-list">
-            <li><img src="/icons/coche.svg" alt="">Covoiturage depuis Pont-de-Roide, une heure de route</li>
-            <li><img src="/icons/coche.svg" alt="">Départ du col, échauffement sur le plat</li>
-            <li><img src="/icons/coche.svg" alt="">Montée en forêt jusqu’aux sommets dégagés</li>
-            <li><img src="/icons/coche.svg" alt="">Boucle au sommet si la météo le permet</li>
+            <li><img src="./icons/coche.svg" alt="">Covoiturage depuis Pont-de-Roide, une heure de route</li>
+            <li><img src="./icons/coche.svg" alt="">Départ du col, échauffement sur le plat</li>
+            <li><img src="./icons/coche.svg" alt="">Montée en forêt jusqu’aux sommets dégagés</li>
+            <li><img src="./icons/coche.svg" alt="">Boucle au sommet si la météo le permet</li>
         </ul>
         <h2 class="detail__subtitle">À prévoir</h2>
         <p>Des chaussures de randonnée imperméables, des guêtres si vous en avez, des gants, un bonnet et une boisson chaude. Si la neige manque ou si la météo est mauvaise, la sortie est annulée : vous êtes prévenu la veille.</p>
 
         <section class="detail__gallery" aria-labelledby="gallery-title">
             <h2 class="detail__subtitle" id="gallery-title">En images</h2>
-            <img src="/medias/fiche-2-galerie-1.webp" alt="Des traces de raquettes dans une forêt enneigée" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Des traces de raquettes dans une forêt enneigée">
-            <img src="/medias/fiche-2-galerie-2.webp" alt="Un thermos et des gants posés sur la neige" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Un thermos et des gants posés sur la neige">
+            <img src="./medias/fiche-2-galerie-1.webp" alt="Des traces de raquettes dans une forêt enneigée" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Des traces de raquettes dans une forêt enneigée">
+            <img src="./medias/fiche-2-galerie-2.webp" alt="Un thermos et des gants posés sur la neige" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Un thermos et des gants posés sur la neige">
         </section>
 
        <h2 class="detail__subtitle">Une autre sortie ?</h2>
         <ul class="outing-list">
             <li>
                 <article class="outing-card">
-                    <a class="outing-card__image-link" href="/cretes-du-lomont.html">
-                        <img class="outing-card__image" src="/medias/item-1-les-cretes-du-lomont.webp" alt="Une crête boisée, avec vue sur une vallée">
+                    <a class="outing-card__image-link" href="./cretes-du-lomont.html">
+                        <img class="outing-card__image" src="./medias/item-1-les-cretes-du-lomont.webp" alt="Une crête boisée, avec vue sur une vallée">
                     </a>
                     <header class="outing-card__content">
                         <p class="outing-card__level">Moyen</p>
-                        <h3 class="outing-card__title"><a href="/cretes-du-lomont.html">Les crêtes du Lomont</a></h3>
+                        <h3 class="outing-card__title"><a href="./cretes-du-lomont.html">Les crêtes du Lomont</a></h3>
                         <ul class="outing-card__details">
-                            <li><img src="/icons/calendrier.svg" alt=""><span>Dim. 7 mars · 9 h</span></li>
-                            <li><img src="/icons/denivele.svg" alt=""><span>14 km · 520 m de dénivelé</span></li>
+                            <li><img src="./icons/calendrier.svg" alt=""><span>Dim. 7 mars · 9 h</span></li>
+                            <li><img src="./icons/denivele.svg" alt=""><span>14 km · 520 m de dénivelé</span></li>
                         </ul>
                     </header>
                 </article>
@@ -120,27 +122,26 @@
     </dialog>
 
     <footer class="footer">
-  <img class="footer__logo" src="/icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
+  <img class="footer__logo" src="./icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
   <p class="footer__nom">Les Semelles du Lomont</p>
   <p class="footer__activite">Club de randonnée</p>
 
   <address class="footer__infos">
     <p class="footer__ligne">Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans</p>
     <p class="footer__ligne">Permanence le vendredi, 18 h – 20 h</p>
-    <p class="footer__ligne"><img src="/icons/courriel-jaune.svg" alt=""><a class="footer__lien-contact" href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></p>
-    <p class="footer__ligne"><img src="/icons/telephone-jaune.svg" alt="">03 53 01 00 44</p>
+    <p class="footer__ligne"><img src="./icons/courriel-jaune.svg" alt=""><a class="footer__lien-contact" href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a></p>
+    <p class="footer__ligne"><img src="./icons/telephone-jaune.svg" alt="">03 53 01 00 44</p>
   </address>
 
   <nav class="footer__nav" aria-label="Pied de page">
     <ul class="footer__liste">
-      <li><a class="footer__lien" href="/sorties.html">Les sorties</a></li>
-      <li><a class="footer__lien" href="/le-club.html">Le club</a></li>
-      <li><a class="footer__lien" href="/contact.html">Contact et adhésion</a></li>
-      <li><a class="footer__lien" href="/mentions-legales.html">Mentions légales</a></li>
+      <li><a class="footer__lien" href="./sorties.html">Les sorties</a></li>
+      <li><a class="footer__lien" href="./le-club.html">Le club</a></li>
+      <li><a class="footer__lien" href="./contact.html">Contact et adhésion</a></li>
+      <li><a class="footer__lien" href="./mentions-legales.html">Mentions légales</a></li>
     </ul>
   </nav>
   <p class="footer__copyright">© 2027 Les Semelles du Lomont — association loi 1901</p>
 </footer>
-    <script src="./src/script.js" defer></script>
 </body>
 </html>

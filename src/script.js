@@ -1,51 +1,31 @@
-document.querySelectorAll(".page--sortie-detail").forEach((page) => {
-  const photos = Array.from(page.querySelectorAll("[data-lightbox]"));
-  const dialog = page.querySelector(".photo-lightbox");
+// Carrousel photo des fiches de sortie
+const photos = document.querySelectorAll("[data-lightbox]");
+const fenetre = document.querySelector(".photo-lightbox");
+const grandePhoto = document.querySelector(".photo-lightbox__image");
+const legende = document.querySelector(".photo-lightbox__caption");
+const precedent = document.querySelector(".photo-lightbox__previous");
+const suivant = document.querySelector(".photo-lightbox__next");
+const fermer = document.querySelector(".photo-lightbox__close");
 
-  if (!photos.length || !dialog) return;
+let photoActuelle = 0;
 
-  const enlargedImage = dialog.querySelector(".photo-lightbox__image");
-  const caption = dialog.querySelector(".photo-lightbox__caption");
-  const previousButton = dialog.querySelector(".photo-lightbox__previous");
-  const nextButton = dialog.querySelector(".photo-lightbox__next");
-  const closeButton = dialog.querySelector(".photo-lightbox__close");
-  let currentIndex = 0;
-  let activePhoto = null;
+function afficherPhoto(index) {
+  photoActuelle = (index + photos.length) % photos.length;
+  const photo = photos[photoActuelle];
 
-  const showPhoto = (index) => {
-    currentIndex = (index + photos.length) % photos.length;
-    const photo = photos[currentIndex];
-    enlargedImage.src = photo.currentSrc || photo.src;
-    enlargedImage.alt = photo.alt;
-    caption.textContent = photo.dataset.lightboxCaption || "";
-    caption.hidden = !caption.textContent;
-  };
+  grandePhoto.src = photo.src;
+  grandePhoto.alt = photo.alt;
+  legende.textContent = photo.dataset.lightboxCaption || "";
+  legende.hidden = legende.textContent === "";
+}
 
-  const openPhoto = (photo, index) => {
-    activePhoto = photo;
-    showPhoto(index);
-    if (!dialog.open) dialog.showModal();
-  };
-
-  photos.forEach((photo, index) => {
-    photo.addEventListener("click", () => openPhoto(photo, index));
-    photo.addEventListener("keydown", (event) => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        openPhoto(photo, index);
-      }
-    });
-  });
-
-  previousButton.addEventListener("click", () => showPhoto(currentIndex - 1));
-  nextButton.addEventListener("click", () => showPhoto(currentIndex + 1));
-  closeButton.addEventListener("click", () => dialog.close());
-
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
-  });
-
-  dialog.addEventListener("close", () => {
-    if (activePhoto) activePhoto.focus({ preventScroll: true });
+photos.forEach((photo, index) => {
+  photo.addEventListener("click", () => {
+    afficherPhoto(index);
+    fenetre.showModal();
   });
 });
+
+precedent.addEventListener("click", () => afficherPhoto(photoActuelle - 1));
+suivant.addEventListener("click", () => afficherPhoto(photoActuelle + 1));
+fermer.addEventListener("click", () => fenetre.close());
