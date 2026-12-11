@@ -44,7 +44,12 @@
         <header class="detail__hero">
         <img class="detail__hero-image"
             src="/medias/item-2-raquettes.webp"
-            alt="Des randonneurs en raquettes dans la neige">
+            alt="Des randonneurs en raquettes dans la neige"
+            data-lightbox
+            data-lightbox-caption="Sur les hauteurs du Ballon, après la forêt."
+            tabindex="0"
+            role="button"
+            aria-label="Agrandir la photo : Des randonneurs en raquettes dans la neige">
             <p class="outing-card__level">Moyen</p>
             <h1 class="page-heading__title">Raquettes au Ballon d’Alsace</h1>
             <p class="page-heading__intro">La dernière sortie en raquettes de la saison, au départ du col, dans la forêt puis sur les sommets enneigés. Les raquettes sont prêtées par le club.</p>
@@ -80,8 +85,8 @@
 
         <section class="detail__gallery" aria-labelledby="gallery-title">
             <h2 class="detail__subtitle" id="gallery-title">En images</h2>
-            <img src="/medias/fiche-2-galerie-1.webp" alt="Des traces de raquettes dans une forêt enneigée">
-            <img src="/medias/fiche-2-galerie-2.webp" alt="Un thermos et des gants posés sur la neige">
+            <img src="/medias/fiche-2-galerie-1.webp" alt="Des traces de raquettes dans une forêt enneigée" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Des traces de raquettes dans une forêt enneigée">
+            <img src="/medias/fiche-2-galerie-2.webp" alt="Un thermos et des gants posés sur la neige" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Un thermos et des gants posés sur la neige">
         </section>
 
        <h2 class="detail__subtitle">Une autre sortie ?</h2>
@@ -104,6 +109,16 @@
         </ul>
 
     </main>
+    <dialog class="photo-lightbox" aria-label="Visionneuse photo">
+        <button class="photo-lightbox__close" type="button" aria-label="Fermer">×</button>
+        <button class="photo-lightbox__previous" type="button" aria-label="Photo précédente">‹</button>
+        <figure class="photo-lightbox__figure">
+            <img class="photo-lightbox__image" alt="">
+            <figcaption class="photo-lightbox__caption" hidden></figcaption>
+        </figure>
+        <button class="photo-lightbox__next" type="button" aria-label="Photo suivante">›</button>
+    </dialog>
+
     <footer class="footer">
   <img class="footer__logo" src="/icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
   <p class="footer__nom">Les Semelles du Lomont</p>
@@ -126,5 +141,6 @@
   </nav>
   <p class="footer__copyright">© 2027 Les Semelles du Lomont — association loi 1901</p>
 </footer>
+    <script src="./src/script.js" defer></script>
 </body>
 </html>

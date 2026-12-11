@@ -44,7 +44,12 @@
         <header class="detail__hero">
         <img class="detail__hero-image"
             src="/medias/item-1-les-cretes-du-lomont.webp"
-            alt="Une crête boisée, avec vue sur une vallée">
+            alt="Une crête boisée, avec vue sur une vallée"
+            data-lightbox
+            data-lightbox-caption="Sur la crête, à mi-parcours : la vallée du Doubs en contrebas."
+            tabindex="0"
+            role="button"
+            aria-label="Agrandir la photo : Une crête boisée, avec vue sur une vallée">
         <p class="outing-card__level">Moyen</p>
         <h1 class="page-heading__title">Les crêtes du Lomont</h1>
         <p class="page-heading__intro">Une boucle sur la ligne de crête qui domine la vallée du Doubs, avec la vue sur les Alpes par temps clair. Un classique du club, magnifique au printemps, quand la forêt reverdit. </p>
@@ -81,8 +86,8 @@
 
      <section class="detail__gallery" aria-labelledby="gallery-title">
     <h2 class="detail__subtitle" id="gallery-title">En images</h2>
-    <img src="/medias/fiche-1-galerie-1.webp" alt="Un groupe de randonneurs sur un sentier forestier">
-    <img src="/medias/fiche-1-galerie-2.webp" alt="Une pause pique-nique face à la vue">
+    <img src="/medias/fiche-1-galerie-1.webp" alt="Un groupe de randonneurs sur un sentier forestier" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Un groupe de randonneurs sur un sentier forestier">
+    <img src="/medias/fiche-1-galerie-2.webp" alt="Une pause pique-nique face à la vue" data-lightbox tabindex="0" role="button" aria-label="Agrandir la photo : Une pause pique-nique face à la vue">
     </section>
 
     <h2 class="detail__subtitle">Une autre sortie ?</h2>
@@ -117,6 +122,16 @@
   </li>
 </ul>
     </main>
+    <dialog class="photo-lightbox" aria-label="Visionneuse photo">
+        <button class="photo-lightbox__close" type="button" aria-label="Fermer">×</button>
+        <button class="photo-lightbox__previous" type="button" aria-label="Photo précédente">‹</button>
+        <figure class="photo-lightbox__figure">
+            <img class="photo-lightbox__image" alt="">
+            <figcaption class="photo-lightbox__caption" hidden></figcaption>
+        </figure>
+        <button class="photo-lightbox__next" type="button" aria-label="Photo suivante">›</button>
+    </dialog>
+
     <footer class="footer">
   <img class="footer__logo" src="/icons/logo-boussole-jaune.svg" alt="Logo Les Semelles du Lomont">
   <p class="footer__nom">Les Semelles du Lomont</p>
@@ -139,5 +154,6 @@
   </nav>
   <p class="footer__copyright">© 2027 Les Semelles du Lomont — association loi 1901</p>
 </footer>
+    <script src="./src/script.js" defer></script>
 </body>
 </html>
