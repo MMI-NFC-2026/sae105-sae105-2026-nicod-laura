@@ -11,6 +11,7 @@ Ajouter la vidéo
 Toutes les pages ont la même structure : header, main, footer.``
 J’ai utilisé des balises qui ont un sens : nav pour les menus, article pour les sorties, address pour les coordonnées, dl pour les infos pratiques, form pour le contact.
 
+J'ai vérifier toutes les pages avec W3C validator 
 ## Le CSS
 Difficultés :
 - Les icônes en couleurs
