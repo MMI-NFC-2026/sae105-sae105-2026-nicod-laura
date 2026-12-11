@@ -814,6 +814,66 @@ header.outing-card__content {
   border: 1px solid var(--couleur-texte-secondaire);
 }
 
+/* Page 404 */
+.page--404 {
+  padding: 112px 40px 32px;
+}
+
+.page--404 .page-heading__title {
+  margin: 0 0 24px;
+  font-size: var(--taille-typo-4xl);
+  line-height: 1.05;
+}
+
+.page--404 .page-heading__intro {
+  max-width: 560px;
+  margin: 0;
+  font-size: var(--taille-typo-base);
+  line-height: 1.55;
+}
+
+.page--404 .search-form {
+  margin: 24px 0 0;
+}
+
+.page--404 .search-form label {
+  display: block;
+  margin-bottom: 12px;
+  font-family: var(--typographie-titre), sans-serif;
+  font-size: var(--taille-typo-xl);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.page--404 .search-form input {
+  min-height: 48px;
+  margin: 0 0 12px;
+}
+
+.page--404 .search-form .bouton {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--typographie-texte), sans-serif;
+  font-size: var(--taille-typo-base);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.page--404 .search-form .bouton img {
+  display: block;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 480px) {
+  .page--404 {
+    padding: 48px 24px 32px;
+  }
+}
+
 /* Page du club */
 .club__video {
   width: 100%;
